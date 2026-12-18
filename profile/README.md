@@ -12,10 +12,17 @@ It is a working lab first, and it is shared on purpose: the code and the rules a
 
 ## Where to start
 
-1. [Why grumpyLab exists](https://github.com/grumpyLab/grumpyLab-core/blob/main/docs/why.md): the problem, the choices, and what it asks of whoever runs it.
-2. [The core's README](https://github.com/grumpyLab/grumpyLab-core#readme), then [the bootstrap order](https://github.com/grumpyLab/grumpyLab-core/blob/main/docs/bootstrap-order.md).
-3. [The example configuration](https://github.com/grumpyLab/grumpyLab-config-public#readme), to try the core and to start your own.
-4. [The journey](https://github.com/grumpyLab/grumpyLab-core/blob/main/docs/journey.md): how it got here, mistakes included.
+1. [Getting started](https://github.com/grumpyLab/grumpyLab-core/blob/main/docs/getting-started.md): which repositories to clone, the folder they go in, and the first checks. One command sets it up (below).
+2. [Why grumpyLab exists](https://github.com/grumpyLab/grumpyLab-core/blob/main/docs/why.md): the problem, the choices, and what it asks of whoever runs it.
+3. [The core's README](https://github.com/grumpyLab/grumpyLab-core#readme), then [the bootstrap order](https://github.com/grumpyLab/grumpyLab-core/blob/main/docs/bootstrap-order.md).
+4. [The example configuration](https://github.com/grumpyLab/grumpyLab-config-public#readme), to try the core and to start your own.
+5. [The journey](https://github.com/grumpyLab/grumpyLab-core/blob/main/docs/journey.md): how it got here, mistakes included.
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/grumpyLab/grumpyLab-core/main/scripts/get-started | sh
+```
+
+It makes a `grumpyLab/` folder with the core and the example configuration side by side. [The guide](https://github.com/grumpyLab/grumpyLab-core/blob/main/docs/getting-started.md) shows how to read the script before running it, or to clone by hand.
 
 ## Repositories
 
