@@ -24,6 +24,15 @@ curl -fsSL https://raw.githubusercontent.com/grumpyLab/grumpyLab-core/main/scrip
 
 It makes a `grumpyLab/` folder with the core and the example configuration side by side. [The guide](https://github.com/grumpyLab/grumpyLab-core/blob/main/docs/getting-started.md) shows how to read the script before running it, or to clone by hand.
 
+## What is being worked on
+
+The [public board](https://github.com/orgs/grumpyLab/projects/2/views/3) shows the tickets of the repositories below:
+
+- [Goals](https://github.com/orgs/grumpyLab/projects/2/views/3): the milestones, with what is done and what is left
+- [In progress](https://github.com/orgs/grumpyLab/projects/2/views/2): open tickets by status
+- [Done](https://github.com/orgs/grumpyLab/projects/2/views/4): a selection of finished work, by area
+- [Open work](https://github.com/orgs/grumpyLab/projects/2/views/1): every open ticket on the board
+
 ## Repositories
 
 | Repository | What it is for |
